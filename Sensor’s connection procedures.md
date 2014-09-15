@@ -1,1 +1,1 @@
-The procedure for the initial connection of the sensor:
+Sensor's initial connection procedure:
